@@ -527,6 +527,30 @@ Copilot CLI 支援自帶模型供應商，可接 OpenAI 相容端點、Azure Ope
 - sudo mode 會吃掉第一次送出：驗完身分回來要確認信箱真的加上了，沒加上就再送一次
 - Pack 合作夥伴的限時優惠從你啟用那刻起算，重新驗證**不會**重置它們；[Copilot 學生資格每月自動重評](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students)，驗證信箱被移除後舊 coupon 遲早失效
 
+### GitHub Education 2026 防退件申請清單與實戰避坑（2026-11-30 補充）
+
+近年 GitHub 收緊自動化風控（AI 文件 OCR＋瀏覽器地理定位比對），台灣學生常見退件原因幾乎都出在以下四點：
+
+1. **送件前先補齊帳號 4 項設定**：
+   - `Settings → Emails`：加入 `.edu.tw` 並完成驗證（**保留個人 Gmail 當 Primary**，避免畢業後學校停信導致無法救帳）。
+   - `Settings → Public profile`：**Name** 填寫與英文在學證明一致的英文姓名（不要只填暱稱或留空）。
+   - `Settings → Billing and plans → Payment information`：填妥真實姓名與聯絡地址（**不需綁定信用卡**，系統核對身分會比對這欄）。
+   - `Settings → Password and authentication`：務必開啟 **2FA（雙重驗證）**，未開無法送出教育申請。
+2. **文件優先用「英文版在學證明」**：台灣實體學生證正面多為純中文且沒有當學期有效期限，極易被 OCR 秒拒；請從校務系統下載含「英文校名、英文姓名、當學期日期」的英文在學證明，或連同背面當學期註冊章一起清晰實拍。
+3. **關閉 VPN 並允許瀏覽器定位**：切勿在企業 VPN、學校跳板機或海外節點下送件，否則會觸發 `You appear to be far from your school`；在職專班建議改用台灣個人手機網路實拍上傳。
+4. **核准後同步時間差**：通過後後端權限同步約需 **1–24 小時**，記得再到 `Settings → Copilot` 確認已啟用。
+
+**按需兌換與防自動扣款守則**：
+
+- **不要一天把 80+ 項福利全點開**：雲端點數（DigitalOcean 12 個月）與學習平台（Frontend Masters 6 個月、DataCamp 等）都是從「按下兌換」開始倒數，留到專題期、黑客松或寒暑假再啟用最划算。
+- **Copilot Student Auto mode 提效技巧**：行內補全不限次數（先寫註解＋函式型別簽名再按 Tab）；用 Chat / Agent 時一次只餵 1–3 個關聯檔案並用 `#file` 指定上下文，減少 Auto mode 無效來回。
+- **4 大零成本實戰組合**：
+  - 個人作品集：`Namecheap / Name.com` 免費網域 ＋ `GitHub Pro` Pages / Vercel ＋ `JetBrains` 全家桶。
+  - 專題與黑客松：`Azure for Students` $100（免卡）＋ `DigitalOcean` $200 跑 Docker／API。
+  - AI 與資料科學：`Copilot Student` ＋ `MongoDB Atlas` ＋ `DataCamp`（GPU 走 Kaggle／Colab，省下雲端點數）。
+  - 團隊協作：`GitHub Pro` 私有專案分支保護、Code Owners 與進階 Actions 分鐘數。
+- **防扣款與畢業前 2–3 個月遷移**：領取免費網域當天立即關閉 `Auto-Renew`；雲端主機設好 Budget Alert、展示結束即停機；畢業不再續驗時 GitHub 帳號與所有 repo **不會被刪除**（僅降回 Free），但記得提早將作品集切回 `username.github.io` 並匯出雲端資料庫。
+
 ## 系統需求
 
 - 有效的 `.edu.tw` 電子信箱（在學中）

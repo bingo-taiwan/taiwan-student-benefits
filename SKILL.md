@@ -126,16 +126,18 @@ The Pack is the gateway to 12+ premium services. Application steps:
 4. Upload proof: student ID card photo or enrollment certificate
 5. Wait 3-7 business days for approval (sometimes instant)
 
-**Tips for Taiwan students:**
-- `.edu.tw` emails are well-recognized and usually approved quickly
-- If rejected, try uploading a clearer student ID photo or a fresh enrollment certificate
-- The Pack is valid during enrollment; renew annually
+**Tips for Taiwan students (2026 anti-rejection checklist):**
+- Before applying: add `.edu.tw` as secondary email (keep personal email as Primary), set `Public profile` Name to match your English proof, fill `Billing → Payment information` (no card needed), and enable **2FA**
+- Upload an **English Certificate of Enrollment** with current semester date (Chinese-only student IDs without dates frequently fail OCR)
+- **Turn off VPN** and allow browser Location (otherwise triggers `You appear to be far from your school`)
+- Allow 1–24 hours after approval for Copilot Student permissions to sync, then confirm under `Settings → Copilot`
+- **Redeem on demand**: timed partner offers (DigitalOcean, Frontend Masters, domains) start counting upon redemption; turn off domain `Auto-Renew` immediately
 
 ### Independent Benefits (No Pack Needed)
 
 These can be claimed immediately with just your `.edu.tw` email:
 
-1. **JetBrains** - Apply at jetbrains.com/community/education with `.edu.tw` email
+1. **JetBrains** - Apply at jetbrains.com/community/education with `.edu.tw` email (or link verified GitHub account for instant approval)
 2. **Azure** - No credit card needed; sign up at azure.microsoft.com/free/students
 3. **Figma** - Register with `.edu.tw` at figma.com/education
 4. **Notion** - Sign up with `.edu.tw`, then upgrade under Settings > Plans
@@ -143,14 +145,14 @@ These can be claimed immediately with just your `.edu.tw` email:
 
 ### Renewal Calendar
 
-Many benefits expire annually. The reminder system tracks expiry dates and warns 30 days before renewal is needed.
+Many benefits expire annually or require periodic eligibility checks. The reminder system tracks expiry dates and warns 30 days before renewal is needed.
 
-| Benefit | Duration | Renewal |
-|---------|----------|---------|
-| GitHub Pack | 1 year | Re-verify annually |
+| Benefit | Duration | Renewal / Verification |
+|---------|----------|------------------------|
+| GitHub Pack | 2 years (coupon) | GitHub re-evaluates eligibility monthly; re-verify upon expiry |
 | JetBrains | 1 year | Re-verify annually |
 | Figma Education | 2 years | Re-verify |
-| Azure | 12 months | One-time |
+| Azure | 12 months | Renew while student ($100/yr) |
 | 1Password | 1 year | Via Pack renewal |
 | Notion Plus | During enrollment | Automatic |
 

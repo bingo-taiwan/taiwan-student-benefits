@@ -533,6 +533,26 @@ Pitfalls hit in testing:
 - Sudo mode swallows your first submit: after re-confirming your identity, check the email was actually added, and resubmit if not
 - Partner offers in the Pack start counting from the moment you activate them; re-verifying does **not** reset them. [Copilot student eligibility is re-evaluated monthly](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students), so once the verification email is removed the old coupon will eventually lapse
 
+### GitHub Education 2026 Anti-Rejection Checklist & Practical Combos (Updated 2026-11-30)
+
+GitHub has tightened automated verification (AI OCR + browser geolocation matching). Most rejections for Taiwan students come down to four fixable issues:
+
+1. **Complete 4 account fields before applying**:
+   - `Settings → Emails`: Add and verify your `.edu.tw` email (**keep a personal Gmail as Primary** so graduation never locks you out).
+   - `Settings → Public profile`: Set **Name** to your exact English legal name matching your enrollment certificate.
+   - `Settings → Billing and plans → Payment information`: Fill in your real name and address (**no credit card required** — GitHub checks this for identity matching).
+   - `Settings → Password and authentication`: Enable **2FA** (required to submit an education application).
+2. **Upload an English Certificate of Enrollment**: Most Taiwan student IDs are Chinese-only and lack a semester expiry date, causing OCR rejections. Download an English Certificate of Enrollment showing English school name, your English name, and current semester date.
+3. **Disable VPN and allow browser Location**: Avoid corporate VPNs, campus proxies, or overseas nodes (`You appear to be far from your school`). Part-time/executive students should submit over a personal Taiwan mobile network.
+4. **Post-approval sync delay**: Allow **1–24 hours** after approval for backend permissions to propagate, then verify activation under `Settings → Copilot`.
+
+**Redemption Strategy & Anti-Billing Checklist**:
+
+- **Don't redeem all 80+ perks on day one**: Timed credits (DigitalOcean 12-month credits, Frontend Masters 6 months, DataCamp) start counting the moment you claim them — activate them when you actually start a project, hackathon, or break.
+- **Copilot Student Auto mode tips**: Inline completions are unlimited (write clear comments and type signatures before pressing Tab). For Chat/Agent, attach only 1–3 relevant files with `#file` to cut wasted Auto-mode turns.
+- **4 high-value zero-cost stacks**: Portfolio (`Namecheap/Name.com` + `GitHub Pro` Pages + `JetBrains`), Capstone/Hackathon (`Azure` $100 no-card + `DigitalOcean` $200), AI/Data Science (`Copilot Student` + `MongoDB Atlas` + `DataCamp` + Kaggle/Colab GPU), Team CI/CD (`GitHub Pro` branch protection + Actions).
+- **Avoid surprise charges & pre-graduation prep**: Disable `Auto-Renew` the same day you claim a free domain; set Budget Alerts on Azure/DO; graduating **never deletes your GitHub repos** (account downgrades to Free), just migrate custom domains back to `username.github.io` and export cloud DBs 2–3 months ahead.
+
 ## Requirements
 
 - A valid `.edu.tw` email address (currently enrolled)
