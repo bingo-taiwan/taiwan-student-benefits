@@ -447,6 +447,18 @@
       "expiry_date": null,
       "renewal_info": "monthly",
       "url": "https://perplexity.ai/students"
+    },
+    {
+      "id": "google-ai-student",
+      "name": "Google AI Student Offer (Plus NT$0 / Pro NT$160 / Pro+YT NT$250)",
+      "category": "ai",
+      "requires_pack": false,
+      "value": "NT$0/mo (Plus 12m, list NT$165) | NT$160/mo (Pro 5TB, list NT$650) | NT$250/mo (Pro+YT, list NT$849)",
+      "status": "pending",
+      "done_date": null,
+      "expiry_date": null,
+      "renewal_info": "annual SheerID verification (Plus 12m free, redeem by 2026-12-31; Pro up to 4 years)",
+      "url": "https://one.google.com/ai-student"
     }
   ]
 }

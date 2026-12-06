@@ -16,8 +16,8 @@
 | 生產力工具 | Notion Plus、Microsoft 365、Obsidian | 3 |
 | 學習平台 & 認證 | Coursera、Kaggle、NVIDIA DLI、IBM | 5+ |
 | 影音串流 | Spotify、Apple Music、YouTube Premium | 3 |
-| AI 工具 | Perplexity Pro | 1 |
-| **合計** | | **37+ 項** |
+| AI 工具 | Perplexity Pro、Google AI 學生方案 | 2 |
+| **合計** | | **38+ 項** |
 
 ## 快速開始
 
@@ -238,6 +238,7 @@ reminder.log                   ← 提醒紀錄（持續累加）
 | 服務 | 類型 | .edu.tw | 畢業後 | 用途與應用場景 |
 |------|------|---------|--------|--------------|
 | [Perplexity Pro](https://www.perplexity.ai/students) | A | 否（SheerID） | 恢復原價 | AI 搜尋引擎，學生免費最長 2 年（原價 $20/月 ≈ NT$6,664/年），推薦同學可再延長。[2025-07-15 起持續開放，無截止日](https://www.ithome.com.tw/news/170076)（調查日期：2026-03-22） |
+| [Google AI 學生方案（Google One）](https://one.google.com/ai-student) | A | 否（SheerID，限個人 Gmail） | 恢復原價 | **全方案皆為新台幣計價（非美元）**，限年滿 18 歲台灣大專校院在學學生、須用個人 `@gmail.com` 綁卡申請（學校 Workspace 不適用）：① **AI Plus（400 GB）**前 12 個月 **NT$0/月**（原價 NT$165/月，須於 2026-12-31 前兌換）；② **AI Pro（5 TB）**75% 折 **NT$160/月**（原價 NT$650/月，最長 4 年）；③ **AI Pro（5 TB）＋ YouTube Premium** 70% 折 **NT$250/月**（原價 NT$849/月，最長 4 年）（實查日期：2026-12-06） |
 
 ### DevOps 與進階
 
@@ -269,6 +270,7 @@ B 類服務（帳號綁定 `.edu.tw` 信箱的服務）是畢業後受影響最�
 - **YouTube Premium 學生方案**：每年重新驗證
 - **Apple Music 學生方案**：透過 UNiDAYS 每年驗證
 - **Perplexity Pro**：依 SheerID 驗證週期
+- **Google AI 學生方案（Google One）**：透過 SheerID 每年重新驗證（AI Plus 免費 12 個月期滿自動以 NT$165/月續訂；AI Pro / Pro＋YT 組合最長 4 年）
 
 ### 畢業前必做清單
 

@@ -188,6 +188,7 @@ Also see Namecheap and Name.com in the GitHub Pack section for free domains.
 | ID | Service | What You Get | Cost | URL |
 |----|---------|-------------|------|-----|
 | perplexity | Perplexity Pro | 50% off ($10/mo) | Discounted | https://perplexity.ai/students |
+| google-ai-student | Google AI Student Offer (Google One) | **TWD (NT$) pricing**: AI Plus 400GB NT$0/mo for 12m (list NT$165/mo, redeem by 2026-12-31); AI Pro 5TB 75% off at NT$160/mo (list NT$650/mo, up to 4 yrs); AI Pro + YouTube Premium 70% off at NT$250/mo (list NT$849/mo, up to 4 yrs) | Free / Discounted (NT$) | https://one.google.com/ai-student |
 | gemini | Google Gemini | Access via school Google Workspace | Free (school-dependent) | https://workspace.google.com/solutions/education |
 
 ---
@@ -236,6 +237,7 @@ Register with your preferred email. Student status is verified through a separat
 | Spotify Student | SheerID | Taiwan universities supported. Register with any email. |
 | YouTube Premium | SheerID | Tied to your Google account; verification is separate |
 | Perplexity Pro | SheerID | Account email and verification email can be different |
+| Google AI Student Offer | SheerID | Requires personal `@gmail.com` (school Workspace ineligible) + payment method; billed in TWD (NT$) |
 | Miro Education | edu email OR student ID upload | If edu email not recognized, contact support with student ID |
 | AWS Educate | Prefer edu email, personal OK with extra docs | Using personal email requires replying with college ID; slower approval |
 | Postman Student Expert | Complete training modules | No email verification needed; anyone can earn the badge |

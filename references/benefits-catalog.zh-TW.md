@@ -188,6 +188,7 @@ Pack 是所有福利的入口。請最優先申請。
 | ID | 服務 | 內容 | 費用 | 網址 |
 |----|------|------|------|------|
 | perplexity | Perplexity Pro | 5 折（$10/月） | 折扣價 | https://perplexity.ai/students |
+| google-ai-student | Google AI 學生方案（Google One） | **新台幣計價**：AI Plus 400GB 前 12 個月 NT$0（原 NT$165/月，2026-12-31 前兌換）；AI Pro 5TB 75% 折 NT$160/月（原 NT$650/月，最長 4 年）；AI Pro＋YouTube Premium 70% 折 NT$250/月（原 NT$849/月，最長 4 年） | 免費 / 折扣價（NT$） | https://one.google.com/ai-student |
 | gemini | Google Gemini | 透過學校 Google Workspace 存取 | 免費（視學校而定） | https://workspace.google.com/solutions/education |
 
 ---
@@ -236,6 +237,7 @@ Pack 是所有福利的入口。請最優先申請。
 | Spotify 學生方案 | SheerID | 台灣的大學有支援。可用任何信箱註冊。 |
 | YouTube Premium | SheerID | 綁定你的 Google 帳號；驗證是獨立流程 |
 | Perplexity Pro | SheerID | 帳號信箱和驗證信箱可以不同 |
+| Google AI 學生方案 | SheerID | 必須用個人 `@gmail.com`（學校 Google Workspace 不適用），須綁付款方式；價格皆為新台幣（NT$）計價 |
 | Miro Education | edu 信箱或上傳學生證 | 若 edu 信箱未被辨識，可聯繫客服並附學生證 |
 | AWS Educate | 偏好 edu 信箱，個人信箱需補件 | 用個人信箱需回覆附上學生證；審核較慢 |
 | Postman Student Expert | 完成官方訓練模組 | 不需任何信箱驗證；任何人都能取得徽章 |

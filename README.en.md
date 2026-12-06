@@ -16,8 +16,8 @@ A Claude Code skill + cross-platform reminder system that helps Taiwan universit
 | Productivity | Notion Plus, Microsoft 365, Obsidian | 3 |
 | Learning & Certs | Coursera, Kaggle, NVIDIA DLI, IBM | 5+ |
 | Media | Spotify, Apple Music, YouTube Premium | 3 |
-| AI Tools | Perplexity Pro | 1 |
-| **Total** | | **37+ tracked** |
+| AI Tools | Perplexity Pro, Google AI Student Plans | 2 |
+| **Total** | | **38+ tracked** |
 
 ## Quick Start
 
@@ -238,6 +238,7 @@ Desktop notification           # Windows toast / macOS / Linux notify
 | Service | Type | .edu.tw | After Graduation | Use Cases |
 |---------|------|---------|------------------|-----------|
 | [Perplexity Pro](https://www.perplexity.ai/students) | A | No (SheerID) | Back to full price | AI search engine, free for students up to 2 years (list price $20/month ≈ NT$6,664/year), extendable by referring classmates. [Open-ended since 2025-07-15, no end date announced](https://www.ithome.com.tw/news/170076) (surveyed 2026-03-22) |
+| [Google AI Student Offer (Google One)](https://one.google.com/ai-student) | A | No (SheerID, personal Gmail only) | Back to full price | **Billed in TWD (NT$), NOT USD.** For Taiwan university students aged 18+ using a personal `@gmail.com` with payment method on file (school Workspace accounts ineligible): (1) **AI Plus (400 GB)** **NT$0/mo** for 12 months (list NT$165/mo; redeem by 2026-12-31); (2) **AI Pro (5 TB)** 75% off at **NT$160/mo** (list NT$650/mo, up to 4 years); (3) **AI Pro (5 TB) + YouTube Premium** 70% off at **NT$250/mo** (list NT$849/mo, up to 4 years) (verified 2026-12-06) |
 
 ### DevOps & Advanced
 
@@ -269,6 +270,7 @@ Even when registered with a personal email (Type A), these still require **annua
 - **YouTube Premium Student**: Annual re-verification
 - **Apple Music Student**: Annual verification via UNiDAYS
 - **Perplexity Pro**: Follows the SheerID verification cycle
+- **Google AI Student Offer (Google One)**: Re-verify annually via SheerID (AI Plus auto-renews at NT$165/mo after 12 free months; AI Pro / Pro + YT bundle up to 4 years)
 
 ### Pre-Graduation Checklist
 
